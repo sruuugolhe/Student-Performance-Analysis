@@ -25,19 +25,19 @@ This project analyses students' scores in Mathematics, Reading, and Writing to u
 - Identification of missing values and duplicates
 
 ### Average Subject Scores
-![Average Scores](images/average_scores.png)
+![Average Scores](images/average_scores.png.png)
 
 ### Mathematics Score Distribution
-![Maths Histogram](images/maths_histogram.png)
+![Maths Histogram](images/maths_histogram.png.png)
 
 ### Subject-wise Score Distribution
-![Subject Boxplot](images/subject_boxplot.png)
+![Subject Boxplot](images/subject_boxplot.png.png)
 
 ### Correlation Heatmap
-![Correlation Heatmap](images/correlation_heatmap.png)
+![Correlation Heatmap](images/correlation_heatmap.png.png)
 
 ### Test Preparation Comparison
-![Test Preparation](images/test_preparation.png)
+![Test Preparation](images/test_preparation.png.png)
 
 ## 💡 Key Findings
 - Reading had the highest average score.
