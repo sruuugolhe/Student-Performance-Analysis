@@ -24,12 +24,20 @@ This project analyses students' scores in Mathematics, Reading, and Writing to u
 - Group-wise score comparisons
 - Identification of missing values and duplicates
 
-## 📊 Visualizations
-1. Average subject scores – Bar Chart
-2. Mathematics score distribution – Histogram
-3. Subject-wise score distribution – Box Plot
-4. Numerical relationships – Correlation Heatmap
-5. Test preparation comparison – Grouped Bar Chart
+### Average Subject Scores
+![Average Scores](images/average_scores.png)
+
+### Mathematics Score Distribution
+![Maths Histogram](images/maths_histogram.png)
+
+### Subject-wise Score Distribution
+![Subject Boxplot](images/subject_boxplot.png)
+
+### Correlation Heatmap
+![Correlation Heatmap](images/correlation_heatmap.png)
+
+### Test Preparation Comparison
+![Test Preparation](images/test_preparation.png)
 
 ## 💡 Key Findings
 - Reading had the highest average score.
